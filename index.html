@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chess Bot</title>
+</head>
+<body>
+
+<h2>Chess Bot</h2>
+
+<button onclick="playerMove('e2e4')">Play e2e4</button>
+
+<p>Open console (Right click → Inspect → Console)</p>
+
+<script>
+// Stockfish (already included)
+const engine = new Worker("https://cdn.jsdelivr.net/npm/stockfish/stockfish.js");
+
+// Bot strength (change number to test)
+const depth = 4; // 1 easy → 12 hard
+
+let moves = [];
